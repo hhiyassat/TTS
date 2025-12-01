@@ -22,7 +22,7 @@ pip install -r requirements.txt
 Edit the text in `main.py`:
 
 ```python
-TEXT_TO_SYNTHESIZE = "أَنَا اِسْمِي مُحَمَّد عَوَّاد"
+TEXT_TO_SYNTHESIZE = "اللُّغَةُ العَرَبِيَّةُ لُغَةٌ جَمِيلَةٌ وَغَنِيَّةٌ بِالمَعَانِي"
 ```
 
 Run:
@@ -32,6 +32,16 @@ python main.py
 ```
 
 Output will be saved to `output/` directory.
+
+## Creating ONNX Models
+
+To create ONNX models for deployment in other languages (Kotlin, C++, JavaScript, etc.):
+
+1. See `create_onnx.md` for detailed instructions
+2. Run: `cd onnx_run && python convert_to_onnx.py`
+3. This generates ONNX models in `onnx_models/` directory (~228 MB)
+
+**Note**: ONNX model files are not included in the repository (too large). You must generate them locally using the guide.
 
 ## Project Structure
 
