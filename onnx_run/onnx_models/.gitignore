@@ -1,0 +1,6 @@
+# This folder contains deployment files
+# All files should be committed except temporary files
+*.tmp
+*.log
+__pycache__/
+*.pyc

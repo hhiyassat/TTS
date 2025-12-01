@@ -1,0 +1,21 @@
+# Inference Configuration for Arabic TTS
+# Model paths
+model_path: pretrained/fastpitch_ar_adv.pth
+vocoder_state_path: pretrained/hifigan-asc-v1/hifigan-asc.pth
+vocoder_config_path: pretrained/hifigan-asc-v1/config.json
+
+# Default inference parameters - OPTIMIZED FOR BEST HUMAN-LIKE VOICE APPEARANCE
+# Fine-tuned for most natural, clear, and human-sounding voice quality
+default_speed: 0.9        # Slightly slower for more natural rhythm (best for human-like speech)
+default_denoise: 0.01     # Higher denoising for cleaner, more polished sound (best clarity)
+default_speaker_id: 0     # Speaker ID (0-3 available, try different IDs for voice variation)
+default_batch_size: 2
+
+# Output settings
+output_sample_rate: 22050
+output_dir: samples/output
+
+# Diacritizers (optional)
+shakkala_path: pretrained/diacritizers/shakkala_second_model6.pth
+shakkelha_path: pretrained/diacritizers/shakkelha_rnn_3_big_20.pth
+
