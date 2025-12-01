@@ -22,3 +22,7 @@ output/
 *.swp
 *.swo
 *~
+
+# ONNX models (too large for git, generate locally)
+onnx_run/onnx_models/*.onnx
+onnx_run/onnx_models/test_python/test_output.wav
